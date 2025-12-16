@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pkl
+*.joblib
+*.egg-info/
+.dist/
+.build/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Generated outputs
+submission.csv
+
+# Documents (optional/local)
+*.doc
+*.docx
+
+# Data (Kaggle)
+/data/raw/*.csv
+/data/processed/*
+
+# Artifacts
+/artifacts/*
+!/artifacts/.gitkeep
+
+# Local env
+.env
+kaggle.json
