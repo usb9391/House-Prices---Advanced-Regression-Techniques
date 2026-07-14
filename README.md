@@ -2,7 +2,7 @@
 
 课题来源：Kaggle 竞赛 **House Prices - Advanced Regression Techniques**。
 
-## 课题分析（你可以在开题报告里直接用的要点）
+## 课题分析
 - **任务类型**：监督学习回归（Regression）。
 - **目标变量**：`SalePrice`（房屋成交价）。
 - **评价指标**：Kaggle 使用 **RMSLE**（对数均方根误差），本项目采用：
@@ -17,7 +17,7 @@
 - `artifacts/`：训练产物（模型文件）
 
 ## 准备数据
-1. 从 Kaggle 竞赛页面下载数据（需要登录）。
+1. 从 Kaggle 竞赛页面下载数据。
 2. 解压后把以下文件放入 `data/raw/`：
    - `train.csv`
    - `test.csv`
